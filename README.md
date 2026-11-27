@@ -1,24 +1,56 @@
-# Sitio web de J.C. MarqzRa
+# J.C. MarqzRa | Sitio web oficial
 
-Sitio estático para GitHub Pages.
+Sitio web oficial del autor J.C. MarqzRa.
+Un espacio dedicado a la creación literaria, las ilustraciones
+y la exploración de historias a través de distintos géneros.
 
-## Publicación
+## Sitio web
 
-1. Crea un repositorio público en GitHub, por ejemplo `jc-marqzra-web`.
-2. Desde esta carpeta ejecuta:
-   ```bash
-   git init
-   git add .
-   git commit -m "Primera versión de la web"
-   git branch -M main
-   git remote add origin https://github.com/TU-USUARIO/jc-marqzra-web.git
-   git push -u origin main
-   ```
-3. En GitHub: Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/(root)` → Save.
-4. Visita `https://TU-USUARIO.github.io/jc-marqzra-web/` cuando termine el despliegue.
+https://jcmarqzra.github.io/jc-marqzra-web/
 
-## Personalización
+## Publicaciones
 
-- Reemplaza la ilustración CSS de la puerta por tu portada cuando quieras.
-- Coloca el PDF gratuito en `assets/primer-cuento.pdf` y habilita el enlace comentado en `index.html`.
-- Sustituye las tiendas sin enlace por enlaces reales cuando se apruebe el libro.
+### No era parte del truco (2026)
+
+Primera publicación del autor, lanzada el 9 de noviembre
+de 2026.
+
+Una colección de cinco cuentos de terror acompañados
+de ilustraciones originales.
+
+Disponible en:
+
+- Amazon Kindle
+- Apple Books
+- Kobo
+- Google Play Libros
+
+El primer cuento se encuentra disponible de manera gratuita
+en el sitio web oficial.
+
+## Redes sociales
+
+- Instagram
+- Facebook
+- TikTok
+
+## Acerca del proyecto
+
+Este sitio tiene como propósito compartir publicaciones,
+proyectos literarios, ilustraciones, novedades y contenido
+relacionado con el proceso creativo del autor.
+
+## Desarrollo web
+
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
+
+## Derechos de autor
+
+© 2026 J.C. MarqzRa. Todos los derechos reservados.
+
+Los textos, ilustraciones y obras originales del autor
+no podrán reproducirse ni distribuirse sin autorización,
+salvo en los casos permitidos por la legislación aplicable.
