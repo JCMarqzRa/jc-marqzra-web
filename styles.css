@@ -28,7 +28,7 @@
     text-decoration:none;
     font-family:Arial,sans-serif;
     font-size:.85rem;
-    transition:background .2s;
+    transition:background .2s
 }
 
 .primary{background:#e8e1d8;color:#161310}
