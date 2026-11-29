@@ -6,7 +6,7 @@ y la exploración de historias a través de distintos géneros.
 
 ## Sitio web
 
-https://jcmarqzra.github.io/jc-marqzra-web/
+https://jcmarqzra.com
 
 ## Publicaciones
 
