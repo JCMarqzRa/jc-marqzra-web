@@ -1,0 +1,110 @@
+/* Catálogo de libros */
+
+.catalogo-libros {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 30px;
+}
+
+/* Distribución de cada libros */
+
+.libro-card {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 50px;
+    align-items: start;
+    padding: 40px 0;
+    border-bottom: 1px solid #393633;
+}
+
+/* Portada */
+
+.libro-portada img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.libro-portada img:hover {
+    transform: scale(1.03);
+}
+
+/* Título del libro */
+
+.libro-info h2 {
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.1;
+    margin: 12px 0;
+}
+
+/* Género literario */
+
+.libro-genero {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #b8a18b;
+}
+
+/* Autor */
+
+.libro-autor {
+    font-size: 15px;
+    color: #aaa;
+}
+
+/* Descripción */
+
+.libro-descripcion {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+/* Datos bibliográficos */
+
+.libro-datos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 20px 0;
+    border-top: 1px solid #393633;
+    font-size: 14px;
+}
+
+.libro-datos p {
+    margin: 0;
+}
+
+/* Botones */
+
+.libro-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 700px) {
+
+    .libro-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .libro-portada {
+        width: 190px;
+        margin: 0 auto;
+    }
+
+    .libro-info h2 {
+        font-size: 32px;
+    }
+
+}
