@@ -24,18 +24,56 @@
 
 .button{
     display: inline-block;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     padding: .85rem 1.4rem;
-    text-decoration:none;
-    font-family:Arial,sans-serif;
-    font-size:.85rem;
-    transition:background .2s
+    text-decoration: none;
+    font-family: Arial,sans-serif;
+    font-size: .85rem;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: all 0.3s ease;
 }
 
-.primary{background:#e8e1d8;color:#161310}
-.primary:hover{background:white}
+.button i {
+    font-size: 18px;
+}
 
-.secondary{border:1px solid #867b70}
-.secondary:hover{background:#28231f}
+/* Botón primario */
+
+.primary {
+    background: var(--text);
+    color: var(--bg);
+}
+
+.primary:hover {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--text);
+    transform: translateY(-3px);
+}
+
+/* Botón secundario */
+
+.secondary {
+    background: transparent;
+    border: 1px solid #867b70;
+    color: var(--text);
+}
+
+.secondary:hover {
+    background: var(--text);
+    color: var(--bg);
+    transform: translateY(-3px);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2.5rem;
+}
 
 .center{
     display: block;
@@ -143,52 +181,3 @@
     transform: scale(1.2);
 }
 
-/* Plataformas de venta */
-
-.libro-tiendas {
-    margin-top: 20px;
-    padding-top: 15px;
-    border-top: 1px solid #393633;
-}
-
-.libro-tiendas p {
-    font-size: 15px;
-    margin-bottom: 15px;
-}
-
-/* Distribución de los botones */
-
-.tiendas-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-/* Apariencia de los botones */
-
-.tiendas-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 18px;
-    border: 1px solid #514c45;
-    border-radius: 6px;
-    color: #e7dfd3;
-    text-decoration: none;
-    font-size: 14px;
-    transition: all 0.3s ease;
-}
-
-/* Tamaño de los iconos */
-
-.tiendas-links i {
-    font-size: 20px;
-}
-
-/* Animación al pasar el cursor */
-
-.tiendas-links a:hover {
-    background-color: #e7dfd3;
-    color: #131210;
-    transform: translateY(-3px);
-}
