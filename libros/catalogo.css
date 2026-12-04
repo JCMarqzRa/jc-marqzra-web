@@ -13,14 +13,18 @@
     grid-template-columns: 240px 1fr;
     gap: 50px;
     align-items: start;
-    padding: 40px 0;
-    border-bottom: 1px solid #393633;
 }
 
 /* Portada */
 
+.libro-portada {
+    width: 240px;
+    max-width: 100%;
+}
+
 .libro-portada img {
     width: 100%;
+    max-width: 240px;
     height: auto;
     display: block;
     border-radius: 3px;
