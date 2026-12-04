@@ -142,3 +142,53 @@
     color: #999999;
     transform: scale(1.2);
 }
+
+/* Plataformas de venta */
+
+.libro-tiendas {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #393633;
+}
+
+.libro-tiendas p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+/* Distribución de los botones */
+
+.tiendas-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Apariencia de los botones */
+
+.tiendas-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border: 1px solid #514c45;
+    border-radius: 6px;
+    color: #e7dfd3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Tamaño de los iconos */
+
+.tiendas-links i {
+    font-size: 20px;
+}
+
+/* Animación al pasar el cursor */
+
+.tiendas-links a:hover {
+    background-color: #e7dfd3;
+    color: #131210;
+    transform: translateY(-3px);
+}
