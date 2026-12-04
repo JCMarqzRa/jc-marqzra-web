@@ -106,19 +106,31 @@
     transform: scale(1.03);
 }
 
+/* Tiendas */
+
 .store-link {
     display: inline-block;
-    padding: 12px 20px;
-    border: 1px solid #444;
-    color: #bda58e;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 1px solid #514c45;
+    border-radius: 6px;
+    color: var(--text);
     text-decoration: none;
     background: transparent;
-    transition: 0.5s;
+    transition: all 0.3s ease;
 }
 
 .store-link:hover {
-    border-color: #bda58e;
-    background: #25211e;
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+    transform: translateY(-3px);
+}
+
+.store-link i {
+    font-size: 18px;
 }
 
 .anuncio-apple {
