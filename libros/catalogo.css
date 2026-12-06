@@ -104,22 +104,29 @@
 /* Plataformas de venta */
 
 .libro-tiendas {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
     margin-top: 5px;
     padding-top: 8px;
     border-top: 1px solid #393633;
+    gap: 8px;
 }
 
 .libro-tiendas p {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     font-size: 13px;
-    margin: 0 0 8px;
+    margin: 0;
+}
+
+.libro-tiendas > span {
+    text-align: right;
+    white-space: nowrap;
 }
 
 /* Distribución de los botones */
 
 .tiendas-links {
+    grid-column: 1/ -1;
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
