@@ -42,29 +42,23 @@
 }
 
 
-/* Título del libro */
+/* Info del libro */
 
-.libro-info h2 {
+.libro-info h2 { /* Titulo */
     font-size: 36px;
     font-weight: normal;
     line-height: 1.1;
     margin: 12px 0;
 }
 
-
-/* Género literario */
-
-.libro-genero {
+.libro-genero { /* Genero */
     font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 3px;
     color: var(--muted);
 }
 
-
-/* Autor */
-
-.libro-autor {
+.libro-autor { /*Autor */
     font-size: 15px;
     color: var(--muted);
 }
