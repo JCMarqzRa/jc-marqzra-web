@@ -1,208 +1,218 @@
-/* Presentación del libro */ 
+/* Contenedor general */
 
-.presentacion-libro {
-    display: flex;
-    align-items: center;
-    gap: 2rem;
-
+.contenido-libro {
     max-width: 900px;
     margin: 0 auto;
-    padding: 3rem 1.5rem;
-
-    border-bottom: 1px solid var(--line);
+    padding: 50px 30px;
 }
 
 
-/* Portada del libro */
+/* Distribución de los artículos */
 
-.portada-libro {
-    flex-shrink: 0;
+.libro-card + .libro-card {
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line);
+}
+
+
+/* Presentación del libro */
+
+.presentacion {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+
+/* Portada */
+
+.libro-portada {
     width: 180px;
+    max-width: 100%;
 }
 
-.portada-libro img {
-    display: block;
+.libro-portada img {
     width: 100%;
     height: auto;
-    border-radius: 4px;
-    box-shadow: 0 8px 20px #0003;
+    display: block;
+    border-radius: 3px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
 }
 
-/* Primer cuento */
 
-.datos-libro {
-    flex: 1;
-    min-width: 0;
+/* Título del libro */
+
+.libro-info h2 {
+    font-size: 36px;
+    font-weight: normal;
+    line-height: 1.1;
+    margin: 12px 0;
 }
 
-.datos-libro h1 {
-    font-size: clamp(1.8rem, 4vw, 3rem);
-    margin: 0 0 1rem;
-    line-height: 1.15;
-}
 
-.datos-libro p {
-    margin: 0.4rem 0;
+/* Género literario */
+
+.libro-genero {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
     color: var(--muted);
 }
 
-.datos-libro a {
-    display: inline-block;
-    margin-top: 1rem;
-    font-size: 0.9rem;
+
+/* Autor */
+
+.libro-autor {
+    font-size: 15px;
+    color: var(--muted);
+}
+
+
+/* Enlace a la información */
+
+.libro-info a {
     color: var(--text);
     text-decoration: underline;
 }
 
-.datos-libro a:hover {
-    opacity: 0.7;
-}
 
+/* Muestra gratuita */
 
 .muestra-gratuita {
     text-align: center;
-    padding: 2.5rem 1.5rem 0;
+    margin-bottom: 30px;
 }
 
 .muestra-gratuita h2 {
-    font-family: Arial, sans-serif;
-    font-size: 0.75rem;
-    letter-spacing: 0.2em;
+    font-size: 12px;
     text-transform: uppercase;
+    letter-spacing: 3px;
     color: var(--muted);
-    margin: 0 0 0.5rem;
 }
 
 .muestra-gratuita p {
-    font-size: 1rem;
     font-style: italic;
     color: var(--muted);
+}
+
+
+/* Lectura del cuento */
+
+.lectura h1 {
+    text-align: center;
+}
+
+.fin-cuento {
+    text-align: center;
+    letter-spacing: 5px;
+    margin: 40px 0;
+}
+
+
+/* Información final */
+
+.informacion h2 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.libro-descripcion {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 20px 0;
+    text-align: justify;
+}
+
+
+/* Datos bibliográficos */
+
+.libro-datos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+}
+
+.libro-datos p {
     margin: 0;
 }
 
 
-.fin-cuento {
-    text-align: center;
-    margin: 3rem 0;
-    letter-spacing: 0.3em;
-    font-size: 1rem;
-    color: var(--muted);
-}
+/* Plataformas de venta */
 
-/* Información del libro */
-
-.informacion-libro {
-    max-width: 900px;
-    margin: 3rem auto 0;
-    padding: 3rem 1.5rem;
-
+.libro-tiendas {
+    margin-top: 5px;
+    padding-top: 8px;
     border-top: 1px solid var(--line);
 }
 
-.informacion-libro h2 {
-    font-size: clamp(1.6rem, 3vw, 2.2rem);
-    margin: 0 0 1.5rem;
-}
-
-.informacion-libro h3 {
-    font-size: 1.4rem;
-    font-weight: normal;
-    margin-top: 2rem;
-}
-
-.informacion-libro p {
-    text-align: justify;
-    color: var(--text);
-    line-height: 1.8;
+.libro-tiendas p {
+    font-size: 13px;
+    margin: 0 0 8px;
 }
 
 
-/* Invitación a continuar leyendo */
+/* Distribución de los botones */
 
-.continuar-leyendo {
-    text-align: center;
-    margin-bottom: 3rem;
-}
-
-.continuar-leyendo p {
-    text-align: center;
-    font-style: italic;
-    color: var(--muted);
-}
-
-/* Datos del libro */
-
-.datos-editoriales {
-    margin: 2rem 0;
-}
-
-.dato-editorial {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 1rem;
-
-    padding: 0.8rem 0;
-    border-bottom: 1px solid var(--line);
-}
-
-.dato-editorial span:first-child {
-    color: var(--muted);
-}
-
-.dato-editorial span:last-child {
-    color: var(--text);
-    text-align: right;
-}
-
-.precio-libro {
-    font-size: 1.2rem;
-    font-weight: bold;
-}
-
-/* Tiendas */
-
-.informacion-libro .stores {
+.tiendas-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.8rem;
-    margin-top: 1.5rem;
+    gap: 12px;
 }
 
-.informacion-libro .store-link {
+
+/* Apariencia de los botones */
+
+.tiendas-links a {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    border-color: var(--line);
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.tiendas-links i {
+    font-size: 16px;
+}
+
+.tiendas-links a:hover {
+    background-color: var(--text);
+    color: var(--bg);
+    transform: translateY(-3px);
 }
 
 
-/* Adaptarlo a dispositivos */
+/* Adaptación para celulares */
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
 
-    .presentacion-libro {
-        gap: 1.2rem;
-        padding: 2rem 1.2rem;
+    .contenido-libro {
+        padding: 30px 20px;
     }
 
-    .portada-libro {
+    .presentacion {
+        grid-template-columns: 110px 1fr;
+        gap: 20px;
+    }
+
+    .libro-portada {
         width: 110px;
     }
 
-    .datos-libro h1 {
-        font-size: 1.5rem;
+    .libro-info h2 {
+        font-size: 24px;
     }
 
-    .datos-libro p {
-        font-size: 0.85rem;
-    }
-
-    .informacion-libro {
-        padding: 2rem 1.2rem;
-    }
-
-    .informacion-libro .store-link {
-        flex: 1 1 140px;
+    .libro-datos {
+        grid-template-columns: 1fr;
     }
 }
