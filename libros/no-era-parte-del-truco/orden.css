@@ -135,6 +135,7 @@
 
 .libro-datos p {
     margin: 0;
+    text-align: center;
 }
 
 
@@ -156,6 +157,7 @@
 /* Distribución de los botones */
 
 .tiendas-links {
+    text-align: center;
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
