@@ -170,3 +170,31 @@
     }
 
 }
+
+/* Cabecera de plataformas y precio */
+
+.tiendas-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.tiendas-cabecera p {
+    margin: 0;
+}
+
+/* Precio del libro */
+
+.libro-precio {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.libro-precio strong {
+    font-size: 20px;
+    font-weight: normal;
+    color: var(--text);
+}
