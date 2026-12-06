@@ -16,6 +16,13 @@
        </nav>
      </header>
      <main>
+	     <article class="lector cuento">
+
+    <h1>Título del cuento</h1>
+
+    <p>Había un gato en mi ventana...</p>
+
+</article>
      </main>
      <footer>
         <div class="social-links">
@@ -48,7 +55,63 @@
      </button>
 
      <div class="menu-lector" id="menu-lector" hidden>
+	  <div cllas="menu-cabecera">
 	     <h3>Ajustes de lectura</h3>
+	     <button id="cerrar-lector" aria-label="Cerrar">x</button>
+	  </div>
+	  <hr>
+	  <p>Apariencia</p>
+	  <div class="temas">
+	     <button class="tema claro" data-theme="light">
+		     <strong>Aa</strong>
+		     <span>Claro</span>
+	     </button>
+             <button class="tema sepia" data-theme="sepia">
+		     <strong>Aa</strong>
+		     <span>Sepia</span>
+	     </button>
+	     <button class="tema oscuro" data-theme="dark">
+		     <strong>Aa</strong>
+		     <span>Oscuro</span>
+	     </button>
+
+        <button class="tema negro" data-theme="black">
+            <strong>Aa</strong>
+            <span>Negro</span>
+        </button>
+    </div>
+
+    <label class="tema-auto">
+        <input type="checkbox" id="tema-automatico">
+        Apariencia automática
+    </label>
+
+    <hr>
+
+    <p>Tamaño de letra</p>
+
+    <div class="control-tamano">
+        <button id="reducir-letra">A−</button>
+        <span id="tamano-actual">19 px</span>
+        <button id="aumentar-letra">A+</button>
+    </div>
+
+    <p>Tipografía</p>
+
+    <select id="tipo-letra" aria-label="Tipografía">
+        <option value="Georgia">Georgia</option>
+        <option value="Times New Roman">Times New Roman</option>
+        <option value="Arial">Arial</option>
+        <option value="Verdana">Verdana</option>
+    </select>
+
+    <button id="restablecer-lector">
+        Restablecer ajustes
+    </button>
+
+</div>
+
+<script src="../../lector.js"></script>
 	     <p>Apariencia</p>
 	     <p>Tamaño de letra</p>
 	     <p>Tipografía</p>

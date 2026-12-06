@@ -296,31 +296,241 @@ a {
     right: 25px;
     width: 55px;
     height: 55px;
+
     border-radius: 50%;
-    background: var(--text);
-    color: var(--bg);
-    border: none;
+    border: 1px solid #777;
+    background: #35312c;
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
     font-size: 22px;
     cursor: pointer;
     z-index: 1000;
+
+    transition: background 0.3s;
+}
+
+.boton-flotante:hover {
+    background: #514b44;
 }
 
 /* Menú de lectura */
 
 .menu-lector {
     position: fixed;
-    bottom: 90px;
+    bottom: 95px;
     right: 25px;
-    width: 280px;
+
+    width: 320px;
     max-width: calc(100vw - 50px);
-    padding: 20px;
-    background: var(--surface);
-    color: var(--text);
-    border: 1px solid var(--line);
-    border-radius: 15px;
+    max-height: calc(100dvh - 120px);
+    overflow-y: auto;
+    padding: 18px;
+
+    background: #272624;
+    color: #e8e1d8;
+    border: 1px solid #555;
+    border-radius: 18px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+
+    box-shadow: 0 10px 30px #0004;
     z-index: 1000;
 }
 
 .menu-lector[hidden] {
     display: none;
+}
+
+.menu-lector p {
+    margin: 14px 0 10px;
+    color: #bdb8b2;
+}
+
+.menu-lector hr {
+    border: none;
+    border-top: 1px solid #484644;
+    margin: 20px 0;
+}
+
+.menu-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-cabecera h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+#cerrar-lector {
+    background: transparent;
+    border: none;
+    color: #e8e1d8;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.temas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.tema {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    height: 85px;
+    padding: 10px 3px;
+
+    border: 1px solid #777;
+    border-radius: 9px;
+
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.tema strong {
+    font-size: 20px;
+}
+
+.tema span {
+    font-size: 12px;
+}
+
+.tema.claro {
+    background: #ffffff;
+    color: #171717;
+}
+
+.tema.sepia {
+    background: #f4ecd8;
+    color: #493b2b;
+}
+
+.tema.oscuro {
+    background: #121110;
+    color: #e8e1d8;
+}
+
+.tema.negro {
+    background: #000000;
+    color: #d9d9d9;
+}
+
+.tema.activo {
+    outline: 2px solid #b6a390;
+    outline-offset: -2px;
+}
+
+.tema:hover {
+    border-color: #e8e1d8;
+}
+
+.tema-auto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.tema-auto input {
+    width: 18px;
+    height: 18px;
+    accent-color: #b6a390;
+}
+
+.control-tamano {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.control-tamano button {
+    background: transparent;
+    color: #e8e1d8;
+    border: 1px solid #666;
+    border-radius: 25px;
+    padding: 8px 17px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.control-tamano button:hover {
+    background: #3e3934;
+}
+
+#tamano-actual {
+    font-size: 16px;
+}
+
+#tipo-letra {
+    width: 100%;
+    padding: 12px 15px;
+
+    background: #272624;
+    color: #e8e1d8;
+    border: 1px solid #666;
+    border-radius: 25px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+#restablecer-lector {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+
+    background: transparent;
+    color: #bdb8b2;
+    border: none;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#restablecer-lector:hover {
+    color: #ffffff;
+}
+
+.lector {
+    max-width: var(--reading-width);
+    margin: 0 auto;
+    padding: 30px 20px;
+
+    font-size: var(--font-size);
+    font-family: var(--font-family);
+    line-height: var(--line-height);
+    color: var(--text);
+}
+
+.lector p {
+    font-size: inherit;
+    color: inherit;
+    max-width: none;
+}
+
+.cuento p {
+    text-align: justify;
+    text-indent: 1.5em;
+}
+
+.lector img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 30px auto;
 }
