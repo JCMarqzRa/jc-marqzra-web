@@ -110,8 +110,11 @@
 }
 
 .libro-tiendas p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     font-size: 13px;
-    margin-bottom: 0 0 8px;
+    margin: 0 0 8px;
 }
 
 /* Distribución de los botones */
@@ -120,14 +123,6 @@
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-}
-
-.libro-tiendas p {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 13px;
-    margin: 0 0 8px;
 }
 
 /* Apariencia de los botones */
