@@ -100,7 +100,7 @@
 
 .fin-cuento {
     text-align: center;
-    letter-spacing: 5px;
+    letter-spacing: 20px;
     margin: 40px 0;
 }
 
@@ -110,6 +110,7 @@
 .informacion h2 {
     font-size: 28px;
     font-weight: normal;
+    text-align: center;
 }
 
 .libro-descripcion {
@@ -123,6 +124,7 @@
 /* Datos bibliográficos */
 
 .libro-datos {
+    text-align: center;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
@@ -139,6 +141,7 @@
 /* Plataformas de venta */
 
 .libro-tiendas {
+    text-align: center;
     margin-top: 5px;
     padding-top: 8px;
     border-top: 1px solid var(--line);
