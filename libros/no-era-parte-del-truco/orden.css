@@ -113,13 +113,17 @@
     text-align: center;
 }
 
+.informacion p {
+    text-align: center;
+    margin: 0;
+}
+
 .libro-descripcion {
     font-size: 17px;
     line-height: 1.7;
     margin: 20px 0;
     text-align: justify;
 }
-
 
 /* Datos bibliográficos */
 
@@ -157,12 +161,19 @@
 /* Distribución de los botones */
 
 .tiendas-links {
-    text-align: center;
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
 }
 
+.libro-tiendas .libro-precio {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--text);
+    margin: 15px 0;
+}
 
 /* Apariencia de los botones */
 
@@ -170,12 +181,12 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 6px 12px;
+    padding: 12px 20px;
     border: 1px solid var(--line);
     border-radius: 5px;
     color: var(--text);
     text-decoration: none;
-    font-size: 12px;
+    font-size: 16px;
     transition: all 0.3s ease;
 }
 
