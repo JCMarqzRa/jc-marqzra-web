@@ -122,6 +122,14 @@
     gap: 12px;
 }
 
+.libro-tiendas p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
 /* Apariencia de los botones */
 
 .tiendas-links a {
@@ -171,28 +179,3 @@
 
 }
 
-.tiendas-cabecera {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    margin-bottom: 8px;
-}
-
-.tiendas-cabecera p {
-    margin: 0;
-}
-
-.libro-precio {
-    margin-left: auto;
-    text-align: right;
-    white-space: nowrap;
-    font-size: 13px;
-    color: var(--muted);
-}
-
-.libro-precio strong {
-    font-size: 20px;
-    font-weight: normal;
-    color: var(--text);
-}
