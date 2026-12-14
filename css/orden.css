@@ -1,4 +1,4 @@
-/* Contenedor general */
+/* Página de una obra: presentación, ficha y distribución del contenido. */
 
 .contenido-libro {
     max-width: 900px;
@@ -6,34 +6,25 @@
     padding: 50px 30px;
 }
 
-
-/* Distribución de los artículos */
-
-.libro-card + .libro-card {
+.contenido-libro .libro-card + .libro-card {
     margin-top: 40px;
     padding-top: 40px;
     border-top: 1px solid var(--line);
 }
 
-
-/* Presentación del libro */
-
-.presentacion {
+.contenido-libro .presentacion {
     display: grid;
     grid-template-columns: 180px 1fr;
     gap: 30px;
     align-items: center;
 }
 
-
-/* Portada */
-
-.libro-portada {
+.contenido-libro .libro-portada {
     width: 180px;
     max-width: 100%;
 }
 
-.libro-portada img {
+.contenido-libro .libro-portada img {
     width: 100%;
     height: auto;
     display: block;
@@ -41,64 +32,54 @@
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
 }
 
-
-/* Info del libro */
-
-.libro-info h2 { /* Titulo */
+.contenido-libro .libro-info h1 {
     font-size: 36px;
     font-weight: normal;
     line-height: 1.1;
     margin: 12px 0;
 }
 
-.libro-genero { /* Genero */
+.contenido-libro .libro-genero {
     font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 3px;
     color: var(--muted);
 }
 
-.libro-autor { /*Autor */
+.contenido-libro .libro-autor {
     font-size: 15px;
     color: var(--muted);
 }
 
-
-/* Enlace a la información */
-
-.libro-info a {
+.contenido-libro .libro-info a {
     color: var(--text);
     text-decoration: underline;
 }
 
-
-/* Muestra gratuita */
-
-.muestra-gratuita {
+.contenido-libro .muestra-gratuita {
     text-align: center;
     margin-bottom: 30px;
 }
 
-.muestra-gratuita h2 {
+.contenido-libro .muestra-gratuita h2 {
     font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 3px;
     color: var(--muted);
 }
 
-.muestra-gratuita p {
+.contenido-libro .muestra-gratuita p {
     font-style: italic;
     color: var(--muted);
 }
 
-
-/* Lectura del cuento */
-
-.lectura h1 {
+.contenido-libro .lectura .cuento-titulo {
+    font-size: clamp(3.2rem, 7vw, 6.8rem);
+    margin: 1rem 0 1.4rem;
     text-align: center;
 }
 
-.fin-cuento {
+.contenido-libro .fin-cuento {
     text-align: center;
     font-size: 65px;
     font-weight: normal;
@@ -107,29 +88,25 @@
     margin: 50px 0;
 }
 
-/* Información final */
-
-.informacion h2 {
+.contenido-libro .informacion h2 {
     font-size: 28px;
     font-weight: normal;
     text-align: center;
 }
 
-.informacion p {
+.contenido-libro .informacion p {
     text-align: center;
     margin: 0;
 }
 
-.libro-descripcion {
+.contenido-libro .libro-descripcion {
     font-size: 17px;
     line-height: 1.7;
     margin: 20px 0;
     text-align: justify;
 }
 
-/* Datos bibliográficos */
-
-.libro-datos {
+.contenido-libro .libro-datos {
     text-align: center;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -139,37 +116,31 @@
     font-size: 14px;
 }
 
-.libro-datos p {
+.contenido-libro .libro-datos p {
     margin: 0;
     text-align: center;
 }
 
-
-/* Plataformas de venta */
-
-.libro-tiendas {
+.contenido-libro .libro-tiendas {
     text-align: center;
     margin-top: 5px;
     padding-top: 8px;
     border-top: 1px solid var(--line);
 }
 
-.libro-tiendas p {
+.contenido-libro .libro-tiendas p {
     font-size: 13px;
     margin: 0 0 8px;
 }
 
-
-/* Distribución de los botones */
-
-.tiendas-links {
+.contenido-libro .tiendas-links {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
 }
 
-.libro-tiendas .libro-precio {
+.contenido-libro .libro-tiendas .libro-precio {
     font-size: 28px;
     font-weight: bold;
     text-align: center;
@@ -177,9 +148,7 @@
     margin: 15px 0;
 }
 
-/* Apariencia de los botones */
-
-.tiendas-links a {
+.contenido-libro .tiendas-links a {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -192,39 +161,35 @@
     transition: all 0.3s ease;
 }
 
-.tiendas-links i {
+.contenido-libro .tiendas-links i {
     font-size: 16px;
 }
 
-.tiendas-links a:hover {
+.contenido-libro .tiendas-links a:hover {
     background-color: var(--text);
     color: var(--bg);
     transform: translateY(-3px);
 }
 
-
-/* Adaptación para celulares */
-
 @media (max-width: 700px) {
-
     .contenido-libro {
         padding: 30px 20px;
     }
 
-    .presentacion {
+    .contenido-libro .presentacion {
         grid-template-columns: 110px 1fr;
         gap: 20px;
     }
 
-    .libro-portada {
+    .contenido-libro .libro-portada {
         width: 110px;
     }
 
-    .libro-info h2 {
+    .contenido-libro .libro-info h1 {
         font-size: 24px;
     }
 
-    .libro-datos {
+    .contenido-libro .libro-datos {
         grid-template-columns: 1fr;
     }
 }

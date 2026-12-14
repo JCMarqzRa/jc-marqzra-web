@@ -1,154 +1,68 @@
 <!doctype html>
 <html lang="es-MX">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sitio oficial de J.C. MarqzRa. Descubre No era parte del truco, una colección de cinco cuentos ilustrados de terror.">
-  <title>J.C. MarqzRa | No era parte del truco</title>
-  <link rel="icon" type="image/png" href="icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#inicio">J.C. MARQZRA</a>
-    <nav aria-label="Navegación principal">
-	    <!--<a href="#libro">El libro</a>-->
-      <a href="./libros/">Mis libros</a>
-      <!--<a href="#muestra">Muestra gratuita</a>-->
-      <a href="#autor">Autor</a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-content">
-        <p class="eyebrow">Cinco cuentos ilustrados de terror</p>
-        <h1>No era parte<br>del truco</h1>
-        <p class="intro">Hay historias que no terminan cuando cierras el libro.</p>
-        <div class="actions">
-	     <a class="button primary" href="./libros/no-era-parte-del-truco">
-		     <i class="fa-solid fa-book-open"></i>
-		Leer el primer cuento
-	     </a>
-             <a class="button secondary" href="#comprar">
-		     <i class="fa-solid fa-cart-shopping"></i>
-		Conseguir el libro
-	     </a>
-	     <a class="button secondary" href="./libros">
-		     <i class="fa-solid fa-book"></i>
-		Mis libros
-	     </a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sitio oficial de J.C. MarqzRa. Descubre sus libros, ilustraciones y cuentos de terror.">
+    <title>J.C. MarqzRa | No era parte del truco</title>
+    <link rel="icon" type="image/png" href="assets/iconos/icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/redes.css">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  </head>
+  <body>
+    <div id="header-container" data-title="J.C. MARQZRA"></div>
+    <main id="contenido">
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <p class="eyebrow">Cinco cuentos ilustrados de terror</p>
+          <h1>No era parte<br/>del truco</h1>
+          <p class="intro">Hay historias que no terminan cuando cierras el libro.</p>
+          <div class="actions">
+            <a class="button primary" href="libros/no-era-parte-del-truco/"><i aria-hidden="true" class="fa-solid fa-book-open"></i> Leer el primer cuento</a>
+            <a class="button secondary" href="#comprar"><i aria-hidden="true" class="fa-solid fa-cart-shopping"></i> Conseguir el libro</a>
+            <a class="button secondary" href="libros/"><i aria-hidden="true" class="fa-solid fa-book"></i> Mis libros</a>
+          </div>
         </div>
-      </div>
-    <div class="book-cover">
-	  <a href="./libros/no-era-parte-del-truco"></a>
-    <img
-        src="assets/portada.jpg"
-        alt="Portada de No era parte del truco"
-    >
-</div>
-    </section>
-    <section class="section" id="libro">
-      <p class="eyebrow">La obra</p>
-      <h2>Una invitación a lo inquietante</h2>
-      <p><em>No era parte del truco</em> reúne cinco cuentos de terror acompañados de ilustraciones en blanco y negro. Pronto podrás conocer más sobre cada historia.</p>
-    </section>
- <!--   <section class="section section-alt" id="muestra">
-      <p class="eyebrow">Lectura gratuita</p>
-      <h2>La primera historia es tuya</h2>
-      <p>Descubre el primer cuento antes de explorar el libro completo.</p>
-      <a class="button primary center" 
-	 href="./libros" 
-	 target="_blank"
-	 rel="noopener noreferrer">
-      Lee el primer cuento completamente gratis.
-      </a>-->
-      <!--<p class="notice">La muestra en PDF estará disponible próximamente.</p>-->
-      <!-- Cuando esté listo, sustituye el aviso por: <a class="button primary" href="assets/primer-cuento.pdf" download>Descargar muestra en PDF</a> -->
-    </section>
-    <section class="section section-alt" id="comprar">
-      <p class="eyebrow">Edición digital</p>
-      <h2>Consigue el libro</h2>
-      <p>Disponible en las siguientes plataformas digitales.</p>
-      <div class="stores" aria-label="Plataformas de venta">
-	<a href="https://www.amazon.com.mx/dp/B0HRC3L9HZ"
-	   class="store-link"
-	   target="_blank"
-	   rel="noopener noreferrer">
-		<i class="fa-brands fa-amazon"></i>
-	Amazon Kindle
-	</a>
-	<a href="https://books.apple.com/mx/book/no-era-parte-del-truco/id6832678354"
-	   class="store-link"
-	   target="_blank"
-	   rel="noopener noreferrer">
-		<i class="fa-brands fa-apple"></i>
-	Apple Books
-	</a>
-	<a href="https://www.kobo.com/mx/es/ebook/no-era-parte-del-truco?sId=cbf3298f-22e1-43ae-8203-7a3a959c4d7d&ssId=LbPnhew3S4ditdEROoOAd&cPos=1"
-	   class="store-link"
-	   target="_blank"
-	   rel="noopener noreferrer">
-		<i class="fa-solid fa-book-open"></i>
-	Kobo
-	</a>
-	<a href="https://play.google.com/store/books/details?id=2K8wEgAAQBAJ"
-	   class="store-link"
-	   target="_blank"
-	   rel="noopener noreferrer">
-		<i class="fa-brands fa-google-play"></i>
-	Google Play
-	</a>
-	<a href="https://www.gandhi.com.mx/no-era-parte-del-truco-1990000172205/p"
-	   class="store-link"
-	   target="_blank"
-	   rel="noopener noreferrer">
-		<i class="fa-solid fa-pen-nib"></i>
-	   Gandhi
-	</a>
-	<a hef="https://porrua.mx/no-era-parte-del-truco-1990000172205.html"
-	   class="store-link"
-	   target="_blank"
-	   rel="noopener noreferrer">
-		<i class="fa-solid fa-bookmark"></i>
-	   Porrúa
-	</a>
-		<!-- Anuncio de Apple Books -->
-	<!--<div class="anuncio-apple">
-    <iframe
-        src="assets/Apple_Books.pdf"
-        title="Anuncio de No era parte del truco"
-        loading="lazy">
-    </iframe>
-	</div>-->
-      </div>
-    </section>
-    <section class="section" id="autor">
-      <p class="eyebrow">Detrás de las historias</p>
-      <h2>J.C. MarqzRa</h2>
-      <p>Autor e ilustrador de <em>No era parte del truco</em>.</p>
-      <div class="social-links">
-	   <a href="https://www.instagram.com/j.c.marqzra?knvt=M2JrZXFwN3lvZnQ%3D&utm_source=qr"
-	      target="_blank" 
-	      rel="noopener noreferrer"
-	      aria-label="Instagram">
-	      <i class="fa-brands fa-instagram"></i>
-	   </a>
-	   <a href="https://www.facebook.com/share/1AH6UUf7LW/?mibextid=wwXIfr"
-	      target="_blank"
-	      rel="noopener noreferrer"
-	      aria-label="Facebook">
-	      <i class="fa-brands fa-facebook-f"></i>
-	   <a href="https://www.tiktok.com/@j.c.marqzra?is_from_webapp=1&sender_device=pc"
-	      target="_blank"
-	      rel="noopener noreferrer"
-	      aria-label="TikTok">
-	      <i class="fa-brands fa-tiktok"></i>
-	   </a>
-      </div>
-    </section>
-  </main>
-  <footer>© <span id="year">2026</span> Juan Carlos Márquez Ramírez. Todos los derechos reservados.</footer>
-  <script src="script.js"></script>
-</body>
+        <div class="book-cover">
+          <a href="libros/no-era-parte-del-truco/">
+            <img alt="Portada de No era parte del truco" src="assets/portadas/portada.jpg">
+          </a>
+        </div>
+      </section>
+      <section class="section" id="libro">
+        <p class="eyebrow">La obra</p>
+        <h2>Una invitación a lo inquietante</h2>
+        <p><em>No era parte del truco</em> reúne cinco cuentos de terror acompañados de ilustraciones en blanco y negro. Pronto podrás conocer más sobre cada historia.</p>
+      </section>
+      <section class="section section-alt" id="comprar">
+        <p class="eyebrow">Edición digital</p>
+        <h2>Consigue el libro</h2>
+        <p>Disponible en las siguientes plataformas digitales.</p>
+        <div class="stores" aria-label="Plataformas de venta">
+          <a class="store-link" href="https://www.amazon.com.mx/dp/B0HRC3L9HZ" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-amazon"></i> Amazon Kindle</a>
+          <a class="store-link" href="https://books.apple.com/mx/book/no-era-parte-del-truco/id6832678354" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-apple"></i> Apple Books</a>
+          <a class="store-link" href="https://www.kobo.com/mx/es/ebook/no-era-parte-del-truco?sId=cbf3298f-22e1-43ae-8203-7a3a959c4d7d&amp;ssId=LbPnhew3S4ditdEROoOAd&amp;cPos=1" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-solid fa-book-open"></i> Kobo</a>
+          <a class="store-link" href="https://play.google.com/store/books/details?id=2K8wEgAAQBAJ" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-google-play"></i> Google Play</a>
+          <a class="store-link" href="https://www.gandhi.com.mx/no-era-parte-del-truco-1990000172205/p" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-solid fa-pen-nib"></i> Gandhi</a>
+          <a class="store-link" href="https://porrua.mx/no-era-parte-del-truco-1990000172205.html" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-solid fa-bookmark"></i> Porrúa</a>
+        </div>
+      </section>
+      <section class="section" id="autor">
+        <p class="eyebrow">Detrás de las historias</p>
+        <h2>J.C. MarqzRa</h2>
+        <p>Autor e ilustrador de <em>No era parte del truco</em>.</p>
+        <div class="social-links">
+          <a aria-label="Instagram" href="https://www.instagram.com/j.c.marqzra?knvt=M2JrZXFwN3lvZnQ%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a>
+          <a aria-label="Facebook" href="https://www.facebook.com/share/1AH6UUf7LW/?mibextid=wwXIfr" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-facebook-f"></i></a>
+          <a aria-label="TikTok" href="https://www.tiktok.com/@j.c.marqzra?is_from_webapp=1&amp;sender_device=pc" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </section>
+    </main>
+    <div id="footer-container" data-social="false"></div>
+    <script type="module" src="js/script.js"></script>
+  </body>
 </html>

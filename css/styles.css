@@ -1,0 +1,135 @@
+/* Base compartida: colores, tipografía, secciones y botones. */
+
+:root {
+    color-scheme: dark;
+    --bg: #121110;
+    --surface: #1d1a18;
+    --text: #e8e1d8;
+    --muted: #b0a59a;
+    --line: #3e3934;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia,'Times New Roman',serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+}
+
+.eyebrow {
+    font-family: Arial,sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .22em;
+    font-size: .73rem;
+    color: #b6a390;
+}
+
+h1,h2 {
+    line-height: 1.12;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: clamp(3.2rem,7vw,6.8rem);
+    margin: 1rem 0 1.4rem;
+}
+
+h2 {
+    font-size: clamp(2rem,4vw,3rem);
+    margin: .5rem 0 1.5rem;
+}
+
+.button {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: .85rem 1.4rem;
+    text-decoration: none;
+    font-family: Arial,sans-serif;
+    font-size: .85rem;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.button i {
+    font-size: 18px;
+}
+
+.primary {
+    background: var(--text);
+    color: var(--bg);
+}
+
+.primary:hover {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--text);
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #867b70;
+    color: var(--text);
+}
+
+.secondary:hover {
+    background: var(--text);
+    color: var(--bg);
+    transform: translateY(-3px);
+}
+
+.center {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 5rem clamp(1.25rem,10vw,12rem);
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section p:not(.eyebrow) {
+    max-width: 670px;
+    color: var(--muted);
+}
+
+.section-alt {
+    background: var(--surface);
+    max-width: none;
+}
+
+.section-alt>* {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.notice {
+    border-left: 2px solid #8f7b63;
+    padding-left: 1rem;
+    font-style: italic;
+}
+
+@media(max-width:700px) {
+    .section {
+        padding: 4rem 1.5rem;
+    }
+}

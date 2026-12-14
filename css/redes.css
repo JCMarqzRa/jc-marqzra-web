@@ -1,0 +1,25 @@
+/* Redes sociales compartidas por el pie y la sección del autor. */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    color: #ffffff;
+    font-size: 26px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #999999;
+    transform: scale(1.2);
+}
+
+body[data-lector] .social-links a {
+    color: var(--text);
+}

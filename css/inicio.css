@@ -1,0 +1,176 @@
+/* Portada y secciones exclusivas de la página de inicio. */
+
+.hero {
+    min-height: 78vh;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: auto;
+    padding: 5rem clamp(1.25rem,6vw,6rem);
+}
+
+.intro {
+    color: var(--muted);
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2.5rem;
+}
+
+.door-art {
+    height: 420px;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(ellipse,#3a3028 0%,#1b1816 45%,#121110 73%);
+}
+
+.door {
+    position: relative;
+    width: 190px;
+    height: 320px;
+    background: linear-gradient(100deg,#201914,#0c0b0a 65%);
+    border: 12px solid #3a3028;
+    box-shadow: 0 0 0 3px #15110e,18px 20px 50px #000;
+    transform: perspective(500px) rotateY(-9deg);
+}
+
+.knob {
+    position: absolute;
+    right: 18px;
+    top: 52%;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #b79c6b;
+    box-shadow: 0 0 12px #b79c6b;
+}
+
+.stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+    margin-top: 2rem;
+}
+
+.stores span {
+    border: 1px solid var(--line);
+    padding: .6rem 1rem;
+    color: var(--muted);
+    font: .8rem Arial,sans-serif;
+}
+
+@media(max-width:700px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 4rem;
+    }
+
+    .door-art {
+        height: 280px;
+    }
+
+    .door {
+        transform: scale(.72);
+    }
+}
+
+.book-cover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.book-cover img {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+    transition: transform 0.5s ease;
+}
+
+.book-cover img:hover {
+    transform: scale(1.03);
+}
+
+.store-link {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 1px solid #514c45;
+    border-radius: 50px;
+    color: var(--text);
+    text-decoration: none;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.store-link:hover {
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+    transform: translateY(-3px);
+}
+
+.store-link i {
+    font-size: 18px;
+}
+
+.anuncio-apple {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.anuncio-apple iframe {
+    width: 500px;
+    max-width: 100%;
+    height: 520px;
+    border: none;
+}
+
+.anuncio-kindle iframe {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.anuncio-kindle iframe {
+    width: 500px;
+    max-width: 100%;
+    height: 520px;
+    border: none;
+}
+
+.anuncio-kobo iframe {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.anuncio-kobo iframe {
+    width: 500px;
+    max-width: 100%;
+    height: 520px;
+    border: none;
+}
+
+.book-cover > a {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+}
