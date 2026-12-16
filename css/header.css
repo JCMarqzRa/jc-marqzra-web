@@ -1,6 +1,6 @@
 .site-header {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: center;
     gap: 1rem;
     padding: 1.25rem clamp(1.25rem,6vw,6rem);
@@ -8,36 +8,181 @@
 }
 
 .brand {
+    min-width: 0;
+    overflow-wrap: anywhere;
     font-size: .92rem;
     letter-spacing: .22em;
     text-decoration: none;
     font-weight: bold;
 }
 
-.site-header nav {
+.site-header > nav {
+    grid-column: 2;
+    justify-content: center;
     display: flex;
     flex-wrap: wrap;
     gap: 1.4rem;
 }
 
-.site-header nav a {
+.site-header > nav a {
     font-family: Arial,sans-serif;
     font-size: .8rem;
     color: var(--muted);
     text-decoration: none;
+    white-space: nowrap;
 }
 
 .site-header a:hover {
     color: white;
 }
 
-@media (max-width: 700px) {
+body[data-lector] .site-header a:hover {
+    color: var(--text);
+}
+
+.menu-toggle,
+.menu-movil {
+    display: none;
+}
+
+@media (max-width: 1000px) {
     .site-header {
-        align-items: flex-start;
+        grid-template-columns: 44px minmax(0, 1fr) 44px;
+        gap: .5rem;
+        padding: 1rem;
+    }
+
+    .site-header .brand {
+        grid-column: 2;
+        text-align: center;
+        font-size: clamp(.7rem, 3.2vw, .92rem);
+        letter-spacing: .16em;
+    }
+
+    .site-header > nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        grid-column: 3;
+        display: flex;
         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 8px;
+        border: 0;
+        background: transparent;
+        color: var(--text);
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        width: 25px;
+        height: 2px;
+        background: currentColor;
+    }
+
+    .menu-movil[open] {
+        display: block;
+        position: fixed;
+        inset: 0 0 0 auto;
+        width: min(86vw, 400px);
+        max-width: 100%;
+        height: 100dvh;
+        max-height: 100dvh;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        border-left: 1px solid var(--line);
+        background: var(--bg);
+        color: var(--text);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        animation: menu-entrar .24s ease-out;
+    }
+
+    .menu-movil::backdrop {
+        background: rgb(0 0 0 / 60%);
+    }
+
+    .menu-movil.menu-saliendo {
+        animation: menu-salir .2s ease-in forwards;
+    }
+
+    .menu-panel {
+        display: flex;
+        flex-direction: column;
+        min-height: 100%;
+        padding: max(1rem, env(safe-area-inset-top)) 1.5rem max(1.5rem, env(safe-area-inset-bottom));
+    }
+
+    .menu-cerrar {
+        align-self: flex-end;
+        width: 44px;
+        height: 44px;
+        margin-bottom: 1rem;
+        border: 0;
+        background: transparent;
+        color: inherit;
+        font: 2rem Arial, sans-serif;
+        cursor: pointer;
+    }
+
+    .menu-movil nav {
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid var(--line);
+    }
+
+    .menu-movil nav a {
+        display: block;
+        padding: 1.1rem 0;
+        color: var(--text);
+        text-decoration: none;
+        font: 1.1rem Arial, sans-serif;
+    }
+
+    .menu-movil nav a[aria-current="page"] {
+        text-decoration: underline;
+        text-underline-offset: .3em;
+    }
+
+    .menu-movil .social-links {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        margin: auto 0 0;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+    }
+
+    .menu-movil .social-links a {
+        display: grid;
+        place-items: center;
+        min-width: 44px;
+        min-height: 44px;
+        color: var(--text);
     }
 }
 
-body[data-lector] .site-header a:hover {
-    color: var(--text);
+html.menu-abierto {
+    overflow: hidden;
+}
+
+@keyframes menu-entrar {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes menu-salir {
+    to { transform: translateX(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-movil[open],
+    .menu-movil.menu-saliendo {
+        animation: none;
+    }
 }
