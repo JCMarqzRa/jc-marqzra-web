@@ -59,27 +59,43 @@
 .contenido-libro .libro-acciones {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 20px;
+    gap: 24px;
+    margin-top: 28px;
 }
 
-.contenido-libro .libro-acciones .button {
-    display: inline-flex;
-    padding: 10px 12px;
-    border-radius: 10px;
+.contenido-libro .libro-acciones a {
+    position: relative;
+    flex: 1 0 auto;
+    padding: 8px 4px 12px;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    line-height: 1.4;
+    text-align: center;
     text-decoration: none;
+    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-.contenido-libro .libro-acciones .primary {
-    color: var(--bg);
+.contenido-libro .libro-acciones a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    background: var(--muted);
+    transform: translateX(-50%) rotate(45deg);
 }
 
-.contenido-libro .libro-acciones .primary:hover {
+.contenido-libro .libro-acciones .accion-lectura,
+.contenido-libro .libro-acciones a:hover {
     color: var(--text);
+    border-color: var(--muted);
 }
 
-.contenido-libro .libro-acciones .secondary:hover {
-    color: var(--bg);
+.contenido-libro .libro-acciones a:hover::after {
+    background: var(--text);
 }
 
 .contenido-libro .libro-acciones a:focus-visible {
