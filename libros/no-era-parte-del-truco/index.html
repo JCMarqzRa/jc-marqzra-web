@@ -26,10 +26,14 @@
             <span class="libro-genero">Terror</span>
             <h1 id="titulo-libro">No era parte del truco</h1>
             <p class="libro-autor">por J.C. MarqzRa</p>
-            <p><a href="../">Volver al catálogo</a></p>
+            <nav class="libro-acciones" aria-label="Explorar el libro">
+              <a class="button secondary" href="../">Volver al catálogo</a>
+              <a class="button secondary" href="#sobre-el-libro">Ver libro</a>
+              <a class="button primary" href="#primer-cuento">Leer primer cuento <span aria-hidden="true">↓</span></a>
+            </nav>
           </div>
         </article>
-        <article class="libro-card lectura" aria-labelledby="titulo-cuento">
+        <article class="libro-card lectura" id="primer-cuento" aria-labelledby="titulo-cuento">
           <div class="muestra-gratuita">
             <h2>El primero de cinco.</h2>
           </div>
@@ -148,7 +152,7 @@
         <article class="libro-card informacion">
           <h2>La historia termina aquí.</h2>
           <p>Pero todavía quedan cuatro cuentos por descubrir.</p>
-          <h2>Sobre el libro</h2>
+          <h2 id="sobre-el-libro">Sobre el libro</h2>
           <div class="libro-datos">
             <p><strong>Fecha de publicación:</strong> Noviembre de 2026</p>
             <p><strong>Idioma:</strong> Español</p>

@@ -56,6 +56,42 @@
     text-decoration: underline;
 }
 
+.contenido-libro .libro-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.contenido-libro .libro-acciones .button {
+    display: inline-flex;
+    padding: 10px 12px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.contenido-libro .libro-acciones .primary {
+    color: var(--bg);
+}
+
+.contenido-libro .libro-acciones .primary:hover {
+    color: var(--text);
+}
+
+.contenido-libro .libro-acciones .secondary:hover {
+    color: var(--bg);
+}
+
+.contenido-libro .libro-acciones a:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 4px;
+}
+
+#primer-cuento,
+#sobre-el-libro {
+    scroll-margin-top: 100px;
+}
+
 .contenido-libro .muestra-gratuita {
     text-align: center;
     margin-bottom: 30px;
@@ -191,5 +227,11 @@
 
     .contenido-libro .libro-datos {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenido-libro .presentacion:has(.libro-acciones) {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
