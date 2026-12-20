@@ -14,13 +14,13 @@
 
 .contenido-libro .presentacion {
     display: grid;
-    grid-template-columns: 180px 1fr;
+    grid-template-columns: 250px minmax(0, 1fr);
     gap: 30px;
     align-items: center;
 }
 
 .contenido-libro .libro-portada {
-    width: 180px;
+    width: 250px;
     max-width: 100%;
 }
 
@@ -177,12 +177,12 @@
     }
 
     .contenido-libro .presentacion {
-        grid-template-columns: 110px 1fr;
+        grid-template-columns: minmax(0, 140px) minmax(0, 1fr);
         gap: 20px;
     }
 
     .contenido-libro .libro-portada {
-        width: 110px;
+        width: 140px;
     }
 
     .contenido-libro .libro-info h1 {
