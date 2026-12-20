@@ -18,7 +18,7 @@
 }
 
 .site-header > nav a {
-    color: #3d3b34;
+    color: var(--text);
 }
 
 .site-header a:hover,
